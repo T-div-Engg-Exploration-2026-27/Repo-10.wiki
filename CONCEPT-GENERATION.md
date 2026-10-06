@@ -31,6 +31,11 @@
 |5|Start machine|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/5e0685e9-e567-4387-a889-1208cd71d7e5" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/c5a7bb8e-5c89-413a-9e0a-e176b1e2d863" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/7659bf87-2c38-41c7-8801-65a4069e43ad" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/55278ead-3cfa-4c42-8bac-323410299537" />|
 |6|Power machine|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/6f519605-18f6-4200-8c72-a6dfd3fba48d" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/5fae8a14-4ac8-4779-89df-3852966f135c" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/8db39999-8c61-481b-8182-fd7b6485e75e" />|<img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/198ab0f6-6237-4c05-b84e-4709924b921a" />|
 
+# 4.4 GENERATED CONCEPTS
+## DESIGN 1:
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/94bb0b42-22c0-4a42-9756-929f76eeb3c6" />
+
+
 
 
 
