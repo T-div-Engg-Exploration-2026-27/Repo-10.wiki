@@ -6,7 +6,7 @@ A badminton shuttlecock launching machine is an automated mechanical device desi
 
 ### 1. Flywheel-Based Shuttlecock Launching Mechanism
 
-[![Flywheel Shuttlecock Launcher](https://img.youtube.com/vi/Q_BKq6YykDY/0.jpg)](https://www.youtube.com/watch?v=Q_BKq6YykDY)
+[![Flywheel Shuttlecock Launcher](https://img.youtube.com/vi/Q_BKq6YykDY/0.jpg)](https://youtu.be/r-upF9Nkt7Y?si=55ixWsCq-3LHSwgt)
 
 **Description:**  
 The flywheel launching mechanism uses one or more rotating wheels driven by motors to propel the object forward. This concept can be adapted for badminton shuttlecocks by using suitable wheel speed, spacing, and compression to launch the shuttlecock consistently. The mechanism provides a useful approach for controlling launching speed and improving repeatability.
