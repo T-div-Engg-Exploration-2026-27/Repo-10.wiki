@@ -20,7 +20,7 @@ This circuit setup uses a microcontroller paired with motor drivers to dynamical
 ---
 
 ### 3. Automated shuttle Feeding & Detection
-[![Infrared shuttle Detection System](https://youtu.be/CvGgPDdLS_0?si=1P61UJZUjF7NKHZL)
+[![Infrared shuttle Detection System](https://img.youtube.com/vi/0w3VHQ-MJOU/0.jpg)](https://www.youtube.com/watch?v=0w3VHQ-MJOU)
 
 **Description:** 
 This design features a mechanical feeding mechanism and optical/IR sensors to detect shuttle presence, control feed timing, and trigger auto-stop or clear routines if a shuttle jam occurs in the hopper pathway.
