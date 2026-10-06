@@ -35,6 +35,14 @@
 ## DESIGN 1:
 <img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/94bb0b42-22c0-4a42-9756-929f76eeb3c6" />
 
+## DESIGN 2:
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/f80d3ac8-c2f1-49e2-a6d9-9de2164836df" />
+
+## DESIGN 3:
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/ee8c3f2b-97b2-4c8b-bc56-240734a00750" />
+
+
+
 
 
 
