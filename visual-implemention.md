@@ -33,6 +33,19 @@ BILL
 | | **TOTAL** | | | | **₹1,035** |
 
 3D
+<img width="1366" height="768" alt="99" src="https://github.com/user-attachments/assets/43f4338c-4575-4ed2-950b-b194365b1afd" />
+<img width="1366" height="768" alt="98" src="https://github.com/user-attachments/assets/0dc86927-31cd-4afe-ab7b-3e9206ab431b" />
+<img width="1366" height="768" alt="97" src="https://github.com/user-attachments/assets/07d3fd84-144b-4d20-af0a-4f9c81bdbc8a" />
+<img width="1366" height="768" alt="96" src="https://github.com/user-attachments/assets/80c66223-97f6-4afe-a9b6-983c108630ed" />
+<img width="1366" height="768" alt="95" src="https://github.com/user-attachments/assets/41b87330-49ba-492f-99c5-5cd6270f7baf" />
+<img width="1366" height="768" alt="94" src="https://github.com/user-attachments/assets/5a702ac2-853a-4faf-94f4-f03782414749" />
+<img width="1366" height="768" alt="94" src="https://github.com/user-attachments/assets/d33dd735-d197-4312-bb3f-9810575eeb8a" />
+<img width="1366" height="768" alt="93" src="https://github.com/user-attachments/assets/90ac6c8e-4e59-4a4f-8941-ba9d478df96c" />
+<img width="1366" height="768" alt="92" src="https://github.com/user-attachments/assets/f7280dd6-f700-44cf-95a8-c323b232e9c8" />
+<img width="1366" height="768" alt="91" src="https://github.com/user-attachments/assets/c8080e13-5829-425a-b6ac-cb6174b157ae" />
+<img width="1366" height="768" alt="90" src="https://github.com/user-attachments/assets/950234ce-3a1f-4c9d-8fc5-7dbdf8741b46" />
+<img width="1365" height="723" alt="M" src="https://github.com/user-attachments/assets/e4664b84-e3bc-4023-b816-1367650467cc" />
+
 
 
 
