@@ -13,6 +13,23 @@ CIRCUIT DIAGRAM
 
 <img width="1365" height="767" alt="CIRCUIT" src="https://github.com/user-attachments/assets/215804a4-dfe7-4950-b336-012b26ddc1ae" />
 
+BILL
+## Bill of Materials: Concept 4 Shuttlecock Launcher
+
+*Team 10. Prices in ₹ and are rough middle values.*
+
+| Sl. No. | Component | Subsystem | Qty | Approx. unit price (₹) | Approx. total (₹) |
+|:-------:|-----------|-----------|:---:|-----------------------:|------------------:|
+| 1 | 12V 60 RPM DC geared motor | Shuttle handling | 1 | 280 | 280 |
+| 2 | Compression spring (steel) | Launching | 2 | 35 | 70 |
+| 3 | Barrel and plunger (PVC pipe plus printed part) | Launching | 1 | 175 | 175 |
+| 4 | Cocking lever (hand lever from scrap) | Launching | 1 | 125 | 125 |
+| 5 | PWM speed controller module (12V, 10A) | Electrical and control | 1 | 195 | 195 |
+| 6 | Toggle switch | Electrical and control | 1 | 30 | 30 |
+| 7 | 12V 2A AC-to-DC adapter | Electrical and control | 1 | 160 | 160 |
+| | **TOTAL** | | | | **₹1,035** |
+
 3D
+
 
 
