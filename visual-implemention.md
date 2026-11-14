@@ -9,5 +9,10 @@ FLOW CHART
 <img width="858" height="1292" alt="F" src="https://github.com/user-attachments/assets/662a5f4d-d82d-47d6-a85d-545d771e1d94" />
 <img width="924" height="1244" alt="L" src="https://github.com/user-attachments/assets/d06a1669-a06c-4371-8abc-3a9a1be93963" />
 
-3D-SHAPE
+CIRCUIT DIAGRAM
+
+<img width="1365" height="767" alt="CIRCUIT" src="https://github.com/user-attachments/assets/215804a4-dfe7-4950-b336-012b26ddc1ae" />
+
+3D
+
 
