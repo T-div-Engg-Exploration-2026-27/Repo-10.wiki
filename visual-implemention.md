@@ -8,8 +8,8 @@
 FLOW CHART
 
 
-<img width="759" height="450" alt="O" src="https://github.com/user-attachments/assets/e86856ac-06b9-4f1f-93b1-b3fa746cde21" />
-<img width="640" height="497" alt="W" src="https://github.com/user-attachments/assets/5489406d-c3f5-48a3-8f07-34603d78c00b" />
+
+<img width="325" height="1600" alt="chart" src="https://github.com/user-attachments/assets/5c7318dc-2c1b-46eb-a33e-06204be34272" />
 
 
 CIRCUIT DIAGRAM
